@@ -1,1 +1,1 @@
-appwrite == 6.0.0
+appwrite ==29.0.0
